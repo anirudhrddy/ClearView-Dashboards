@@ -1,0 +1,34 @@
+{
+  "metrics": [
+    {
+      "name": "total_sales",
+      "label": "Total Sales",
+      "description": "The total amount of sales.",
+      "type": "measure",
+      "expression": "SUM(sales)"
+    },
+    {
+      "name": "users",
+      "label": "Users",
+      "description": "The count of unique users.",
+      "type": "measure",
+      "expression": "COUNT(DISTINCT user_id)"
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "product",
+      "label": "Product",
+      "description": "The product name.",
+      "type": "dimension",
+      "expression": "product"
+    },
+    {
+      "name": "region",
+      "label": "Region",
+      "description": "The sales region.",
+      "type": "dimension",
+      "expression": "region"
+    }
+  ]
+}
